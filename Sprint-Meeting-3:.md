@@ -27,11 +27,12 @@ class SinhvienController extends Controller
 1. Khái niệm
 View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
 
-Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP)
-2. Cấu trúc thư mục
+Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP).
+1. Cấu trúc thư mục
 /resources/views/ Ví dụ: resources/views/medical/index.blade.php
-3. Hiển thị dữ liệu từ controller
+1. Hiển thị dữ liệu từ controller
 Ví dụ controller:
+
 ```php
 return view('medical.index', ['records' => $records]);
 ```
