@@ -21,6 +21,7 @@ class SinhvienController extends Controller
         return view('', compact(''));
     }
 }
+
 # User Story 7: View
 1. Khái niệm
 View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
