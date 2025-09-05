@@ -35,3 +35,4 @@ Ví dụ controller:
 ```php
 return view('medical.index', ['records' => $records]);
 ```
+View nhận được biến $records và hiển thị:
