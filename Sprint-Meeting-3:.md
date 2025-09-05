@@ -30,8 +30,8 @@ Trong Laravel, view được viết bằng Blade Template (có cú pháp mở r�
 1. Cấu trúc thư mục
 /resources/views/ Ví dụ: resources/views/medical/index.blade.php
 1. Hiển thị dữ liệu từ controller
-Ví dụ controller:
 
+Ví dụ controller:
 ```php
 return view('medical.index', ['records' => $records]);
 ```
