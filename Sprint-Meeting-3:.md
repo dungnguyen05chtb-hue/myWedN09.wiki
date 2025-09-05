@@ -34,4 +34,4 @@ Trong Laravel, view được viết bằng Blade Template (có cú pháp mở r�
 Ví dụ controller:
 ```php
 return view('medical.index', ['records' => $records]);
-View nhận được biến $records và hiển thị:
+```
