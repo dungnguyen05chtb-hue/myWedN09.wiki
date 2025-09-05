@@ -6,5 +6,18 @@ Xử lí logic công việc giữa dữ liệu (Model) và giao diện (View)
 **SinhvienController.php** 
 Path: `App\Http\Controllers\SinhvienController`
 
-```bash
 php artisan make:controller SinhvienController
+
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class SinhvienController extends Controller
+{
+    public function hienthiSinhvien(){
+
+        return(view('', compact('')));
+    }
+}
