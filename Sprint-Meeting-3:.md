@@ -8,6 +8,7 @@ Path: `App\Http\Controllers\SinhvienController`
 
 php artisan make:controller SinhvienController
 
+```bash
 <?php
 
 namespace App\Http\Controllers;
@@ -17,7 +18,6 @@ use Illuminate\Http\Request;
 class SinhvienController extends Controller
 {
     public function hienthiSinhvien(){
-
-        return(view('', compact('')));
+        return view('', compact(''));
     }
 }
