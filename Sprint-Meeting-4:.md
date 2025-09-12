@@ -26,7 +26,7 @@ class Customer extends Model
 ```
 ## User story 9: ORM
 Trong Laravel, ORM là Eloquent, giúp ánh xạ bảng trong database thành model và thao tác dữ liệu bằng code PHP thay vì SQL.
-##code
+## code
 1. Student Model
 ```
 Class Customer extends Model {
