@@ -69,7 +69,11 @@ return new class extends Migration
 ![alt](https://github.com/dungnguyen05chtb-hue/myWedN09/blob/main/myFreedom/public/img/488614691-6c1f7f01-6068-4858-ad45-da151d73aeef.png)
 ## User story 10: CRUD
 1. Định nghĩa CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
+
 C – Create: Tạo mới (ví dụ: thêm bản ghi vào bảng, thêm người dùng mới).
+
 R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viên từ bảng).
+
 U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên có id = 05 từ "Nam" thành "Minh").
+
 D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).
