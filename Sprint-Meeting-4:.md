@@ -66,4 +66,5 @@ return new class extends Migration
     }
 ```
 1. Cho dữ liệu vào DatabaseSeeder
+![alt](https://github.com/dungnguyen05chtb-hue/myWedN09/blob/main/myFreedom/public/img/488614691-6c1f7f01-6068-4858-ad45-da151d73aeef.png)
 ## User story 10: CRUD
