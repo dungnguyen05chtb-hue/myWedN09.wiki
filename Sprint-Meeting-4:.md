@@ -77,3 +77,29 @@ R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viê
 U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên có id = 05 từ "Nam" thành "Minh").
 
 D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).
+1. Code
+Read CustomerController
+```
+class CustomerController extends Controller
+{
+    public function readCustomer()
+    {
+        $customer = Customer::All();
+        return view('Customer', compact('customer'));
+    }
+}
+```
+Customer.blade.php
+```<div>
+  
+@foreach($customer as $st)
+
+<div class ="row">
+<div class ="col"> {{$st -> customerName}}</div>
+<div class ="col"> {{$st -> customerAddress}}</div>
+
+</div>
+
+@endforeach
+</div>
+```
