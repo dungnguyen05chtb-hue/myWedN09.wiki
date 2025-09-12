@@ -26,4 +26,44 @@ class Customer extends Model
 ```
 ## User story 9: ORM
 Trong Laravel, ORM là Eloquent, giúp ánh xạ bảng trong database thành model và thao tác dữ liệu bằng code PHP thay vì SQL.
+##code
+1. Student Model
+```
+Class Customer extends Model {
+
+}
+```
+1. Student table
+```
+php artisan make:migration create_Customer_table
+```
+2 methods:
+
+- Up
+```
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('customer', function (Blueprint $table) {
+            $table->id();
+            $table->timestamps();
+            $table->string('customerID');
+            $table->string('customerName');
+            $table->string('customerAddress');
+        });
+    }
+```
+- Down
+```
+ public function down(): void
+    {
+        Schema::dropIfExists('_customer');
+    }
+```
+1. Cho dữ liệu vào DatabaseSeeder
 ## User story 10: CRUD
